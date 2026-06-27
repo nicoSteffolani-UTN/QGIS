@@ -54,7 +54,7 @@ using namespace Qt::StringLiterals;
  * - bool qgsConnectionPool_ConnectionIsValid(T c)                ... return whether a connection is valid
  *
  * Because of issues with templates and QObject's signals and slots, this class only provides helper functions for QObject-related
- * functionality - the place which uses the template is resonsible for:
+ * functionality - the place which uses the template is responsible for:
  *
  * - being derived from QObject
  * - calling initTimer( this ) in constructor
